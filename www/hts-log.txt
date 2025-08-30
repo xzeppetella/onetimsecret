@@ -1,0 +1,37 @@
+HTTrack3.49-2 launched on Sat, 30 Aug 2025 14:39:59 at https://onetimesecret.com
+(httrack https://onetimesecret.com -O ./www )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:41:40	Error: 	"Not Found" (404) at link https://onetimesecret.com/t (from https://onetimesecret.com/)
+14:41:48	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/t (from https://onetimesecret.com/en/)
+14:41:54	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/t (from https://onetimesecret.com/fr/)
+14:41:54	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/t (from https://onetimesecret.com/de/)
+14:42:01	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/privacy/ (from https://onetimesecret.com/privacy?)
+14:42:01	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/privacy/ (from https://onetimesecret.com/privacy?)
+14:42:01	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/privacy/ (from https://onetimesecret.com/privacy?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/terms/ (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/terms/ (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/terms/ (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/site/privacy (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/contact (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/site/privacy/ (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/account/ (from https://onetimesecret.com/terms?)
+14:42:03	Error: 	"Not Found" (404) at link https://onetimesecret.com/docs/support/ (from https://onetimesecret.com/terms?)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/about/t (from https://onetimesecret.com/en/about/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/about/t (from https://onetimesecret.com/fr/about/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/about/t (from https://onetimesecret.com/de/about/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/pricing/t (from https://onetimesecret.com/en/pricing/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/pricing/t (from https://onetimesecret.com/fr/pricing/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/pricing/t (from https://onetimesecret.com/de/pricing/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/privacy/t (from https://onetimesecret.com/privacy/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/terms/t (from https://onetimesecret.com/terms/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/en/security/t (from https://onetimesecret.com/en/security/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/fr/security/t (from https://onetimesecret.com/fr/security/)
+14:42:06	Error: 	"Not Found" (404) at link https://onetimesecret.com/de/security/t (from https://onetimesecret.com/de/security/)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 7 seconds : 143 links scanned, 116 files written (18647175 bytes overall) [11760245 bytes received at 92600 bytes/sec], 9631072 bytes transferred using HTTP compression in 77 files, ratio 27%, 17.8 requests per connection
+(26 errors, 0 warnings, 0 messages)
